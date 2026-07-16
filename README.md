@@ -11,9 +11,9 @@
 
 <p align="center">
   <a href="https://qasimahmedsyed.github.io"><img src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/syed-ahmed-qasim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://scholar.google.com/citations?user=rvl3XwgAAAAJ&hl"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://orcid.org/0000-0001-7494-1493"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="https://linkedin.com/in/syed-ahmed-qasim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.credly.com/users/hafiz-syed-ahmed-qasim"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"></a>
   <a href="mailto:qasimahmedsyed@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -88,11 +88,11 @@ Postgraduate AI researcher and university lecturer working at the intersection o
 
 ---
 
-### GitHub Activity
+### GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=qasimahmedsyed&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=C9A24B&icon_color=C9A24B&text_color=C9C3B8&bg_color=0B0A0D" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qasimahmedsyed&layout=compact&hide_border=true&title_color=C9A24B&text_color=C9C3B8&bg_color=0B0A0D" alt="Top languages">
+  <a href="https://github.com/qasimahmedsyed?tab=followers"><img src="https://img.shields.io/github/followers/qasimahmedsyed?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=1A1A1A&labelColor=0B0A0D" alt="Followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=qasimahmedsyed&style=for-the-badge&label=Profile+Views&color=C9A24B" alt="Profile Views">
 </p>
 
 ---
